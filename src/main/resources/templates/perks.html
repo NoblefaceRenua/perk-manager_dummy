@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Perk Manager (JS)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<h1>Perk Manager</h1>
+<button id="seedBtn">Seed sample data</button>
+<section>
+    <h2>Create Perk</h2>
+    <form id="perkForm">
+        <p><label>Title <input type="text" name="title" required></label></p>
+        <p><label>Description <textarea name="description"></textarea></label></p>
+        <p><label>Expiry <input type="date" name="expiryDate"></label></p>
+        <p><label>Region <input type="text" name="region" placeholder="Canada"></label></p>
+        <p><label>Membership
+            <select name="membershipId" id="membershipSelect"></select>
+        </label></p>
+        <p><label>Product
+            <select name="productId" id="productSelect"></select>
+        </label></p>
+        <button type="submit">Save</button>
+    </form>
+</section>
+<section>
+    <h2>Perks</h2>
+    <label>Sort:
+        <select id="sortSelect">
+            <option value="votes">By votes (desc)</option>
+            <option value="expiry">By expiry (soonest)</option>
+            <option value="title">By title</option>
+        </select>
+    </label>
+    <table border="1" cellpadding="4" id="perkTable">
+        <thead>
+        <tr>
+            <th>Title</th>
+            <th>Membership</th>
+            <th>Product</th>
+            <th>Expiry</th>
+            <th>Region</th>
+            <th>Votes</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</section>
+<script src="/app.js"></script>
+</body>
+</html>
